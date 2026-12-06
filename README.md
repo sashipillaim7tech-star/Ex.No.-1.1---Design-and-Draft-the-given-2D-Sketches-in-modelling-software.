@@ -21,6 +21,7 @@ Put the starting point (0,0) in the middle of the Ø40 hole. You will measure ev
 3.Draw one straight line across the middle and one straight line up and down through the middle. These are guide lines. They help you place shapes, and you will use the vertical one to mirror the shape later.  
 
 4.Use the Center Point Circle tool to draw the Ø40 hole and a Ø66 circle, both at the middle point. 
+<img width="1600" height="744" alt="image" src="https://github.com/user-attachments/assets/f366f4f6-2528-4405-8ae9-cb7e36b7745f" />
 
 5.Draw a small R6 circle around the Ø40 circle . Use the mirror option , choose the R6 circle as an object and use the centre of the Ø40 circle. Choose 6 in quantity .
 
@@ -39,6 +40,7 @@ Put the starting point (0,0) in the middle of the Ø40 hole. You will measure ev
 12.Draw a circle R10 and a circle R20. Draw  another concentric circle of R7 and R10.
 
 13.Now use the tangent constraint ,join the R64 circle with  Ø32 and Ø40 circleØ40. Now trim the balance part of the R64 circle.
+<img width="1536" height="1001" alt="image" src="https://github.com/user-attachments/assets/b7d01e2b-f2c1-4f31-bbe9-e600c8b6da51" />
 
 14.Similarly , draw another circle of R20, use the tangent constraint for R32 circle with R10 and Ø40 circle. Now trim the balance part from the R20 circle.
 
@@ -47,6 +49,7 @@ Put the starting point (0,0) in the middle of the Ø40 hole. You will measure ev
 16.Similarly , do the same for the Ø20 circle (drawn at the bottom from the centre) by constructing a R20 circle .
 
 17.Now mirror all the newly drawn objects by selecting them,and select the centre horizontal line as a mirror line .                                                    
+<img width="1184" height="1600" alt="image" src="https://github.com/user-attachments/assets/bd95d18c-82b3-4e54-af98-53117de6c2b6" />
 
 18.Trim the leftover lines to get the desired sketch.
 
@@ -55,6 +58,7 @@ Put the starting point (0,0) in the middle of the Ø40 hole. You will measure ev
 20.Select the extrude option, and choose the created sketch, and type 20mm, a  3D version of the sketch will be observed.
 
 21.Click on the design icon , select the drawing option,choose from drawing, a black panel will appear , in that give ok to it. Then it takes to another file to sketch the created 3D sketch.
+<img width="1365" height="1600" alt="image" src="https://github.com/user-attachments/assets/7c26df75-cb5a-4248-a4a0-685cc9be8223" />
 
 22.Check  for the ratio panel and choose the ratio 1:0.9, and also the sketch will move      along with the cursor and click on a spacious region to name the dimensions of the sketch.
 
