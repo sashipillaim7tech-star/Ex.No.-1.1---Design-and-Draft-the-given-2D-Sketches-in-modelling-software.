@@ -13,35 +13,58 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.Go to autodesk fusion , click on the “new” icon which is present at the left hand side, in that choose part design and select create new .
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+2.Click the top view , where you will draw the shape.
+Put the starting point (0,0) in the middle of the Ø40 hole. You will measure every other size from this point, so do not move it while you work.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.Draw one straight line across the middle and one straight line up and down through the middle. These are guide lines. They help you place shapes, and you will use the vertical one to mirror the shape later.  
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+4.Use the Center Point Circle tool to draw the Ø40 hole and a Ø66 circle, both at the middle point. 
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5.Draw a small R6 circle around the Ø40 circle . Use the mirror option , choose the R6 circle as an object and use the centre of the Ø40 circle. Choose 6 in quantity .
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+6.Draw the top part with a Ø32 circle and a Ø20 hole. Put both centres 65 mm above the middle point. 
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7.Draw the bottom part with a Ø20 circle and a Ø10 hole. Put both centres 50 mm below the middle point. 
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+8.Draw the two side parts with an R10 circle and an R7 hole. Put both centres 47 mm to the left and right of the middle line, and 26 mm below the middle point. 
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+9.Draw the horizontal dimensions ( 47mm from the centre ) and vertical dimensions ( 65 mm from the centre , 24mm and 26mm ) 
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+10.Draw a vertical line from the centre up and down .
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+11.Draw a concentric circle at the top of the vertical line ( 65mm above the centre ) with a diameter of 20mm and 32mm.
 
+12.Draw a circle R10 and a circle R20. Draw  another concentric circle of R7 and R10.
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+13.Now use the tangent constraint ,join the R64 circle with  Ø32 and Ø40 circleØ40. Now trim the balance part of the R64 circle.
+
+14.Similarly , draw another circle of R20, use the tangent constraint for R32 circle with R10 and Ø40 circle. Now trim the balance part from the R20 circle.
+
+15.Draw a concentric circle of Ø20 and  Ø10 about 47mm from the side drawn and trimmed circle. Draw a R10 circle , use tangent constraint with the R10 and  Ø66 circle and trim the balance part with a trim tool . 
+
+16.Similarly , do the same for the Ø20 circle (drawn at the bottom from the centre) by constructing a R20 circle .
+
+17.Now mirror all the newly drawn objects by selecting them,and select the centre horizontal line as a mirror line .                                                    
+
+18.Trim the leftover lines to get the desired sketch.
+
+19.Click on the finish sketch icon. 
+
+20.Select the extrude option, and choose the created sketch, and type 20mm, a  3D version of the sketch will be observed.
+
+21.Click on the design icon , select the drawing option,choose from drawing, a black panel will appear , in that give ok to it. Then it takes to another file to sketch the created 3D sketch.
+
+22.Check  for the ratio panel and choose the ratio 1:0.9, and also the sketch will move      along with the cursor and click on a spacious region to name the dimensions of the sketch.
+
+23.Use the dimensions icon at the top to mark the diameter,radius,horizontal and vertical values of the sketch.
+
 
 ## OUTPUT
+<img width="1917" height="948" alt="Screenshot 2026-11-30 185620" src="https://github.com/user-attachments/assets/c96a3bde-473d-46ed-82d3-e6f8705ca8fb" />
+
+<img width="1920" height="1080" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/2a94eb08-49b9-4fb3-80f9-a0ee09d0ac7d" />
 
 
 ## RESULT
